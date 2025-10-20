@@ -9,5 +9,33 @@ h1 {
 }
 /* Start here by styling the main div section */
 .main {
-    
+    background-color: orange;
+    width: fit-content;
+    padding: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    border: dotted 30px black;
+    border-radius: 10px;
 }
+
+div {
+    font-size: 100px;
+}
+
+span {
+    padding: 50px;
+}
+
+span:after {
+    content: "⁇";
+}
+
+span:active::after {
+    content: "☠️";
+}
+
+#s7:active::after {
+    content: "👻";
+}
+
+
