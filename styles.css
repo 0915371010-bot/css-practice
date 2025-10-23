@@ -23,7 +23,7 @@ div {
 }
 
 span {
-    padding: 50px;
+    padding: 10px;
 }
 
 span:after {
@@ -36,6 +36,10 @@ span:active::after {
 
 #s7:active::after {
     content: "👻";
+}
+span:hover {
+    background-color: aqua;
+    border: 2px solid;
 }
 
 
